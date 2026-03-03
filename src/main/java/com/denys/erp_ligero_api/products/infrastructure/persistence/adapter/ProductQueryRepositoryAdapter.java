@@ -1,6 +1,6 @@
 package com.denys.erp_ligero_api.products.infrastructure.persistence.adapter;
 
-import com.denys.erp_ligero_api.products.application.query.PageResult;
+import com.denys.erp_ligero_api.shared.application.query.PageResult;
 import com.denys.erp_ligero_api.products.domain.model.Product;
 import com.denys.erp_ligero_api.products.domain.port.out.ProductQueryRepository;
 import com.denys.erp_ligero_api.products.infrastructure.persistence.entity.ProductEntity;

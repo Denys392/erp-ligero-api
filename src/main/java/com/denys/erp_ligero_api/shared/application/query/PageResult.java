@@ -1,4 +1,4 @@
-package com.denys.erp_ligero_api.products.application.query;
+package com.denys.erp_ligero_api.shared.application.query;
 
 import java.util.List;
 

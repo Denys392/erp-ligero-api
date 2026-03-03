@@ -1,6 +1,6 @@
 package com.denys.erp_ligero_api.products.domain.port.in;
 
-import com.denys.erp_ligero_api.products.application.query.PageResult;
+import com.denys.erp_ligero_api.shared.application.query.PageResult;
 import com.denys.erp_ligero_api.products.domain.model.Product;
 
 public interface ListProductsUseCase {
